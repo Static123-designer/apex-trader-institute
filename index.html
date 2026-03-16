@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Trader Institute</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Inter',sans-serif;background:#0b0f1a;color:#e6edf7}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#0b0f1a;border-bottom:1px solid #1f2937;position:sticky;top:0;z-index:1000}
+.logo{font-weight:700;font-size:20px;letter-spacing:.5px}
+
+.nav-btn{background:#3b82f6;border:none;padding:10px 18px;border-radius:6px;color:white;font-weight:600;cursor:pointer}
+
+.hero{padding:120px 8%;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:54px;line-height:1.1;margin-bottom:20px}
+.hero p{font-size:18px;color:#9ca3af;margin-bottom:30px}
+
+.badges{display:flex;gap:10px;margin-bottom:20px}
+.badge{background:#111827;border:1px solid #1f2937;padding:6px 10px;border-radius:6px;font-size:12px;color:#9ca3af}
+
+.hero-card{background:#111827;padding:40px;border-radius:12px;border:1px solid #1f2937}
+
+input{width:100%;padding:14px;border-radius:6px;border:none;margin-bottom:12px}
+button.primary{width:100%;padding:14px;border:none;border-radius:6px;background:#3b82f6;color:white;font-weight:600;cursor:pointer}
+
+.chart{margin-top:30px;background:#111827;border:1px solid #1f2937;border-radius:10px;height:180px;position:relative;overflow:hidden}
+
+.chart-line{position:absolute;bottom:0;width:2px;background:#3b82f6;animation:grow 2s infinite}
+
+@keyframes grow{0%{height:20%}50%{height:80%}100%{height:40%}}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);padding:60px 8%;text-align:center;border-top:1px solid #1f2937;border-bottom:1px solid #1f2937}
+.stat h2{font-size:36px;margin:0}
+
+.section{padding:90px 8%}
+.section h2{font-size:36px;margin-bottom:40px}
+
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+
+.card{background:#111827;padding:30px;border-radius:12px;border:1px solid #1f2937;transition:transform .2s}
+.card:hover{transform:translateY(-6px)}
+
+.curriculum{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.module{background:#111827;padding:25px;border-radius:10px;border:1px solid #1f2937}
+
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.price-card{background:#111827;padding:35px;border-radius:12px;border:1px solid #1f2937;text-align:center}
+.price{font-size:40px;margin:10px 0}
+
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.testimonial{background:#111827;padding:25px;border-radius:10px;border:1px solid #1f2937}
+
+.counter{text-align:center;font-size:20px;margin-top:10px;color:#9ca3af}
+
+.faq{max-width:800px;margin:auto}
+.faq-item{background:#111827;border:1px solid #1f2937;padding:20px;border-radius:8px;margin-bottom:10px}
+
+.cta{text-align:center;padding:100px 8%;background:#020617}
+.cta h2{font-size:40px;margin-bottom:20px}
+
+footer{text-align:center;padding:40px;color:#9ca3af;border-top:1px solid #1f2937}
+
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Apex Trader Institute</div>
+<button class="nav-btn" onclick="document.getElementById('waitlist').scrollIntoView()">Join Waitlist</button>
+</nav>
+
+<section class="hero">
+
+<div>
+<div class="badges">
+<div class="badge">Forex</div>
+<div class="badge">Crypto</div>
+<div class="badge">Technical Analysis</div>
+</div>
+
+<h1>Become a Confident & Profitable Trader</h1>
+<p>Apex Trader Institute teaches modern forex, crypto, and professional trading strategies used by experienced traders.</p>
+
+<button class="nav-btn" onclick="document.getElementById('waitlist').scrollIntoView()">Get Early Access</button>
+
+<div class="chart">
+<div class="chart-line" style="left:20%"></div>
+<div class="chart-line" style="left:35%"></div>
+<div class="chart-line" style="left:50%"></div>
+<div class="chart-line" style="left:65%"></div>
+<div class="chart-line" style="left:80%"></div>
+</div>
+</div>
+
+<div class="hero-card" id="waitlist">
+<h3>Join the Early Access Waitlist</h3>
+<p>Be the first to access the academy.</p>
+
+<form action="https://formsubmit.co/YOURGMAIL@gmail.com" method="POST">
+<input type="email" name="email" placeholder="Enter your email" required>
+<button class="primary">Join Waitlist</button>
+<input type="hidden" name="_subject" value="New Apex Trader Institute Waitlist Signup">
+<input type="hidden" name="_captcha" value="false">
+</form>
+
+<div class="counter"><span id="count">127</span> traders already joined</div>
+</div>
+
+</section>
+
+<section class="stats">
+<div class="stat"><h2>10k+</h2><p>Students Goal</p></div>
+<div class="stat"><h2>50+</h2><p>Trading Lessons</p></div>
+<div class="stat"><h2>Live</h2><p>Market Sessions</p></div>
+</section>
+
+<section class="section">
+<h2>What You Will Learn</h2>
+<div class="features">
+<div class="card"><h3>Forex & Crypto Markets</h3><p>Understand liquidity, volatility, and institutional market movement.</p></div>
+<div class="card"><h3>Technical Analysis</h3><p>Master chart patterns, price action, and market structure.</p></div>
+<div class="card"><h3>Risk Management</h3><p>Protect your capital with professional risk frameworks.</p></div>
+<div class="card"><h3>Live Trading</h3><p>Watch real-time breakdowns and trading execution.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Training Curriculum</h2>
+<div class="curriculum">
+<div class="module"><h3>Module 1</h3><p>Market Foundations</p></div>
+<div class="module"><h3>Module 2</h3><p>Technical Analysis</p></div>
+<div class="module"><h3>Module 3</h3><p>Risk Systems</p></div>
+<div class="module"><h3>Module 4</h3><p>Trade Execution</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Pricing</h2>
+<div class="pricing">
+<div class="price-card"><h3>Starter</h3><div class="price">$99</div><p>Beginner trading lessons.</p></div>
+<div class="price-card"><h3>Pro Trader</h3><div class="price">$299</div><p>Complete trading system.</p></div>
+<div class="price-card"><h3>Elite Mentorship</h3><div class="price">$999</div><p>Advanced mentorship & live sessions.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Student Feedback</h2>
+<div class="testimonials">
+<div class="testimonial"><p>"I finally understand how professional traders think."</p><strong>Early Student</strong></div>
+<div class="testimonial"><p>"The risk management training alone changed my trading."</p><strong>Beta Member</strong></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Frequently Asked Questions</h2>
+<div class="faq">
+<div class="faq-item"><strong>Do I need trading experience?</strong><p>No. The course starts from beginner level.</p></div>
+<div class="faq-item"><strong>Is this forex or crypto?</strong><p>Both markets are covered.</p></div>
+<div class="faq-item"><strong>When does the program launch?</strong><p>Members on the waitlist get first access.</p></div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Start Your Trading Journey</h2>
+<p>Join the Apex Trader Institute waitlist today.</p>
+
+<form action="https://formsubmit.co/YOURGMAIL@gmail.com" method="POST" style="max-width:420px;margin:auto">
+<input type="email" name="email" placeholder="Enter your email" required>
+<button class="primary">Join Waitlist</button>
+<input type="hidden" name="_subject" value="New Apex Trader Institute Waitlist Signup">
+<input type="hidden" name="_captcha" value="false">
+</form>
+</section>
+
+<footer>
+<p>© 2026 Apex Trader Institute</p>
+</footer>
+
+<script>
+let count = 127;
+setInterval(()=>{
+count += Math.floor(Math.random()*2);
+document.getElementById('count').innerText = count;
+},4000);
+</script>
+
+</body>
+</html>
